@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elsa Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Your existing stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PURPLE LIQUID ANIMATION STYLES -->
+    <style>
+        #liquidCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: screen;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .liquid-glow {
+            position: relative;
+            z-index: 1;
+            transition: text-shadow .35s ease, filter .35s ease;
+        }
+
+        .liquid-glow.liquid-active {
+            text-shadow:
+                0 0 8px rgba(220, 120, 255, .8),
+                0 0 20px rgba(160, 60, 255, .65),
+                0 0 38px rgba(255, 0, 238, .25);
+            filter: brightness(1.2);
+        }
+
+        a, button {
+            transition: filter .3s ease, text-shadow .3s ease;
+        }
+
+        a.liquid-active,
+        button.liquid-active {
+            filter: brightness(1.4);
+            text-shadow: 0 0 12px rgba(190, 100, 255, .8);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            #liquidCanvas {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <img id="preloader" src="loading.gif" alt="Loading">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar navbar-expand-lg fixed-top mynavbar">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#homee">MyPortfolio</a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#homee">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hobbies">Hobbies</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Aboutme">About me</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#goals">Future Goals</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- BACKGROUND GLOW -->
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+    <div class="glow glow3"></div>
+
+    <!-- HOME -->
+    <section id="homee">
+
+        <div class="home">
+
+            <p class="top-name">ELSA PORTFOLIO</p>
+
+            <div class="main-text">
+
+                <p class="small-text">CREATIVE • DESIGN • CODE</p>
+
+                <h1>
+                    Hello,<br>
+                    I'm <span>Elsa</span>
+                </h1>
+
+                <p class="description">
+                    A creative student exploring design,
+                    technology and digital experiences.
+                </p>
+
+            </div>
+
+            <img src="Elsa.png" alt="Elsa" class="elsa">
+
+            <div class="side-text">
+                <p>CREATING IDEAS</p>
+                <p>BUILDING EXPERIENCES</p>
+                <p>TURNING CREATIVITY</p>
+                <p>INTO DESIGN</p>
+            </div>
+
+            <p class="bottom-left">PORTFOLIO / 2026</p>
+
+            <p class="bottom-right">
+                SCROLL TO EXPLORE ↓
+            </p>
+
+            <h1 class="bottom-right2">
+                Curious<br>
+                Learner
+            </h1>
+
+        </div>
+
+        <img src="seperative.png" alt="seperative">
+
+    </section>
+
+    <!-- HOBBIES -->
+    <section id="hobbies">
+
+        <h2>My Hobbies</h2>
+
+        <p class="hobby-intro">
+            Here are some of the things I enjoy doing in my free time.
+        </p>
+
+        <div class="hobby-box">
+
+            <div class="hobby-card">
+                <img src="books.jpg" alt="Reading">
+                <h3>Reading</h3>
+
+                <p>
+                    I enjoy reading because it helps me discover new ideas
+                    and explore different worlds. Books I read:
+                    Verity, La Tresse, The Silent Patient, Variation...
+
+                    <a href="https://bdebooks.com/en/books/the-silent-patient-by-alex-michaelides/">
+                        <br>Click here and enjoy reading "The Silent Patient" online.
+                    </a>
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <img src="coding.jpg" alt="Coding">
+                <h3>Coding</h3>
+
+                <p>
+                    I enjoy coding and creating websites because I love
+                    turning my ideas into something real. Through CodeBrave,
+                    I have learned more about technology and discovered new
+                    ways to create. At school, I also learned about robotics
+                    and Arduino, which made me even more curious about how
+                    technology works.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <img src="scouting.jpg" alt="Scouting">
+                <h3>Scouting</h3>
+
+                <p>
+                    I have been part of scouting since I was six years old,
+                    and through camping and different activities, I have
+                    learned teamwork, responsibility, and leadership.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <img src="music.jpg" alt="Music">
+                <h3>Music</h3>
+
+                <p>
+                    Music is something I enjoy because it helps me relax
+                    and express myself. I like to listen to Marilynn Naaman,
+                    Wael Kfoury and Melhem Zein, who sang one of my favorite
+                    songs, "Nami".
+                </p>
+
+                <a href="https://youtu.be/521qn1hhHe4?si=XgrIxc8KwASIq1JJ">
+                    Click here to listen to it
+                </a>
+            </div>
+
+            <div class="hobby-card">
+                <img src="camera.jpg" alt="Photography">
+                <h3>Photography</h3>
+
+                <p>
+                    I like taking pictures of beautiful places and
+                    special moments, especially beautiful sky and sunset views.
+                </p>
+            </div>
+
+            <div class="hobby-card">
+                <img src="traveling.jpg" alt="Traveling">
+                <h3>Traveling</h3>
+
+                <p>
+                    I love traveling because every place I visit gives me
+                    a new experience and a special memory. I have explored
+                    many beautiful areas in Lebanon, such as Beirut, Ehden,
+                    Zgharta, Byblos, and Tyre. I especially enjoy discovering
+                    new views, taking pictures of the sky and sunsets, and
+                    experiencing different places and atmospheres. I also
+                    traveled to Turkey when I was nine years old, and it
+                    remains one of my favorite childhood memories. Traveling
+                    makes me feel happy, curious, and inspired to discover
+                    more of the world.
+                </p>
+
+                <a href="https://maps.app.goo.gl/tVmvDq88oBTJWJZs6">
+                    <br>Click to see Byblos's location
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <img src="seperative.png" alt="seperative">
+
+    <!-- ABOUT ME -->
+    <section id="Aboutme">
+
+        <h1 id="Abtme">About Me</h1>
+
+        <p>
+            I’m a 16-year-old developer with a passion for technology and
+            creating innovative digital experiences. I’m constantly learning
+            new technologies and improving my skills to build projects that
+            are both creative and user-friendly.
+
+            <br>
+
+            Programming has taught me how to think critically, solve problems,
+            and turn ideas into reality. I enjoy taking on new challenges,
+            exploring new possibilities, and growing with every project I create.
+        </p>
+
+        <div class="cards">
+
+            <div class="smallcards">
+                <h3 style="font-weight: bold;">2+</h3>
+                <p>Months Coding</p>
+            </div>
+
+            <div class="smallcards">
+                <h3 style="font-weight: bold;">30+</h3>
+                <p>Assignments done</p>
+            </div>
+
+            <div class="smallcards">
+                <h3 style="font-weight: bold;" id="Dedication">70%</h3>
+                <p>Dedication</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <img src="seperative.png" alt="seperative">
+
+    <!-- FUTURE GOALS -->
+    <section id="goals">
+
+        <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis mygoals">
+
+            <div class="col-lg-6 px-0">
+
+                <h1 class="display-4 fst-italic">Future Goals</h1>
+
+                <p class="lead my-3">
+                    A big dream, a clear plan, and the motivation
+                    <br>to make it happen!
+                </p>
+
+                <p class="lead mb-0">
+                    <a href="#" class="text-body-emphasis fw-bold">
+                        Continue reading...
+                    </a>
+                </p>
+
+            </div>
+        </div>
+
+        <div class="container marketing">
+
+            <!-- THREE GOALS -->
+            <div class="row text-center">
+
+                <div class="col-lg-4">
+
+                    <img src="university.jpg"
+                         class="bd-placeholder-img rounded-circle"
+                         width="140"
+                         height="140"
+                         alt="University">
+
+                    <h2 class="fw-normal">🎓 University Journey</h2>
+
+                    <p>
+                        My first goal is to enter a good university and study
+                        a field that matches my interests, especially medicine
+                        or engineering. I want to choose a path that challenges
+                        me, helps me grow, and gives me the opportunity to build
+                        a successful future.
+                    </p>
+
+                    <p>
+                        <a class="btn btn-secondary" href="#">My Goal »</a>
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <img src="scholarship.jpg"
+                         class="bd-placeholder-img rounded-circle"
+                         width="140"
+                         height="140"
+                         alt="Scholarship">
+
+                    <h2 class="fw-normal">🎓 Scholarships</h2>
+
+                    <p>
+                        I hope to earn a scholarship that can help me continue
+                        my education and reach my university goals. I want to
+                        work hard, keep improving my grades, and take part in
+                        activities that help me become a strong and responsible
+                        student.
+                    </p>
+
+                    <p>
+                        <a class="btn btn-secondary" href="#">Dream Big »</a>
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <img src="codingg.jfif"
+                         class="bd-placeholder-img rounded-circle"
+                         width="140"
+                         height="140"
+                         alt="Coding">
+
+                    <h2 class="fw-normal">💻 Coding & AI</h2>
+
+                    <p>
+                        Coding has become an important part of my future.
+                        I want to continue learning programming, web development,
+                        and artificial intelligence so I can turn my ideas into
+                        real projects and use technology to solve problems.
+                    </p>
+
+                    <p>
+                        <a class="btn btn-secondary" href="#">Keep Learning »</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr class="featurette-divider">
+
+            <!-- FEATURETTE 1 -->
+            <div class="row featurette align-items-center">
+
+                <div class="col-md-7">
+
+                    <h2 class="featurette-heading fw-normal lh-1">
+                        📚 Building My Future
+                    </h2>
+
+                    <p class="lead">
+                        I know that reaching my goals will take time, effort,
+                        and dedication. I want to keep learning both inside
+                        and outside school, improve my skills, and discover
+                        new opportunities. Every experience I have today
+                        can help me become the person I want to be in the future.
+                    </p>
+
+                </div>
+
+                <div class="col-md-5">
+
+                    <img src="future.avif"
+                         class="featurette-image img-fluid mx-auto rounded"
+                         width="500"
+                         height="500"
+                         alt="Building my future">
+
+                </div>
+
+            </div>
+
+            <hr class="featurette-divider">
+
+            <!-- FEATURETTE 2 -->
+            <div class="row featurette align-items-center">
+
+                <div class="col-md-7 order-md-2">
+
+                    <h2 class="featurette-heading fw-normal lh-1">
+                        💻 Creating With Technology
+                    </h2>
+
+                    <p class="lead">
+                        I want coding to be more than just something I learn.
+                        I want to use it creatively to build websites, explore AI,
+                        and create projects that are useful and meaningful.
+                        Learning technology gives me the chance to transform
+                        my ideas into something real.
+                    </p>
+
+                </div>
+
+                <div class="col-md-5 order-md-1">
+
+                    <img src="technology.avif"
+                         class="featurette-image img-fluid mx-auto rounded"
+                         width="500"
+                         height="500"
+                         alt="Coding and technology">
+
+                </div>
+
+            </div>
+
+            <hr class="featurette-divider">
+
+            <!-- FEATURETTE 3 -->
+            <div class="row featurette align-items-center">
+
+                <div class="col-md-7">
+
+                    <h2 class="featurette-heading fw-normal lh-1">
+                        🌟 Becoming My Best Self
+                    </h2>
+
+                    <p class="lead">
+                        My future is not only about choosing a career. I also
+                        want to become a confident, creative, responsible,
+                        and independent person. I want to learn from every
+                        experience, accept challenges, and never stop working
+                        toward the dreams I have for myself.
+                    </p>
+
+                </div>
+
+                <div class="col-md-5">
+
+                    <img src="dreams.webp"
+                         class="featurette-image img-fluid mx-auto rounded"
+                         width="500"
+                         height="500"
+                         alt="My dreams and future">
+
+                </div>
+
+            </div>
+
+            <hr class="featurette-divider">
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <div class="container">
+
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4">
+
+            <p class="col-md-4 mb-0 text-white">
+                If you're interested contact me!
+            </p>
+
+            <a href="/"
+               class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+               aria-label="Home">
+
+                <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                    <use xlink:href="#bootstrap"></use>
+                </svg>
+
+            </a>
+
+            <ul class="nav col-md-4 justify-content-end">
+
+                <li class="nav-item">
+                    <a href="mailto:elsa.nassif@icloud.com"
+                       class="nav-link px-2 text-white">
+                        elsa.nassif@icloud.com
+                    </a>
+                </li>
+
+            </ul>
+
+        </footer>
+
+    </div>
+
+    <!-- PURPLE LIQUID CANVAS -->
+    <canvas id="liquidCanvas"></canvas>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ORIGINAL PAGE JAVASCRIPT + LIQUID EFFECT -->
+    <script>
+
+        // PRELOADER
+        window.addEventListener("load", function () {
+            const preloader = document.getElementById("preloader");
+
+            if (preloader) {
+                preloader.style.display = "none";
+            }
+        });
+
+
+        // DEDICATION COUNTER
+        let dedication = 70;
+        const dedicationOutput = document.getElementById("Dedication");
+
+        let dedicationInterval = null;
+
+        function countDedication() {
+            if (dedication >= 100) {
+                clearInterval(dedicationInterval);
+                dedicationInterval = null;
+                return;
+            }
+
+            dedication++;
+            dedicationOutput.textContent = dedication + "%";
+        }
+
+        window.addEventListener("scroll", function () {
+            if (dedicationInterval || dedication >= 100) return;
+
+            dedicationInterval = setInterval(countDedication, 60);
+        });
+
+
+        // ==========================================
+        // PURPLE LIQUID CURSOR ANIMATION
+        // ==========================================
+
+        const canvas = document.getElementById("liquidCanvas");
+        const ctx = canvas.getContext("2d");
+
+        const reduceMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        let width;
+        let height;
+        let pixelRatio;
+
+        function resizeCanvas() {
+            pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+
+            width = window.innerWidth;
+            height = window.innerHeight;
+
+            canvas.width = width * pixelRatio;
+            canvas.height = height * pixelRatio;
+
+            canvas.style.width = width + "px";
+            canvas.style.height = height + "px";
+
+            ctx.setTransform(
+                pixelRatio, 0, 0,
+                pixelRatio, 0, 0
+            );
+        }
+
+        resizeCanvas();
+        window.addEventListener("resize", resizeCanvas);
+
+
+        // POINTER
+        const pointer = {
+            x: -1000,
+            y: -1000,
+            previousX: -1000,
+            previousY: -1000,
+            speed: 0,
+            active: false,
+            lastMove: 0
+        };
+
+
+        // PARTICLES
+        const particles = [];
+        const maxParticles = 180;
+
+        function createParticle(x, y, speed = 0) {
+
+            if (particles.length >= maxParticles) {
+                particles.shift();
+            }
+
+            const angle = Math.random() * Math.PI * 2;
+
+            const velocity = 0.3 + Math.random() * 1.8 + speed * 0.025;
+
+            const radius = 3 + Math.random() * 10;
+
+            particles.push({
+                x: x,
+                y: y,
+
+                vx: Math.cos(angle) * velocity,
+                vy: Math.sin(angle) * velocity,
+
+                radius: radius,
+
+                life: 1,
+                decay: 0.006 + Math.random() * 0.009,
+
+                rotation: Math.random() * Math.PI,
+                rotationSpeed: (Math.random() - 0.5) * 0.06,
+
+                hue: Math.random() > 0.5 ? 275 : 300,
+
+                stretch: 1 + Math.random() * 1.8
+            });
+        }
+
+
+        // POINTER MOVEMENT
+        function handlePointerMove(event) {
+
+            const x = event.clientX;
+            const y = event.clientY;
+
+            const dx = x - pointer.x;
+            const dy = y - pointer.y;
+
+            const distance = Math.sqrt(dx * dx + dy * dy);
+
+            pointer.speed = distance;
+            pointer.previousX = pointer.x;
+            pointer.previousY = pointer.y;
+
+            pointer.x = x;
+            pointer.y = y;
+
+            pointer.active = true;
+            pointer.lastMove = performance.now();
+
+            if (reduceMotion) return;
+
+            const count = Math.min(
+                14,
+                Math.max(2, Math.floor(distance / 8))
+            );
+
+            for (let i = 0; i < count; i++) {
+
+                const progress = i / count;
+
+                const particleX = pointer.previousX +
+                    (x - pointer.previousX) * progress;
+
+                const particleY = pointer.previousY +
+                    (y - pointer.previousY) * progress;
+
+                createParticle(
+                    particleX,
+                    particleY,
+                    pointer.speed
+                );
+            }
+
+            // EXTRA SPLASH WHEN MOVING QUICKLY
+            if (distance > 35) {
+
+                for (let i = 0; i < 5; i++) {
+                    createParticle(x, y, distance);
+                }
+            }
+
+        }
+
+
+        window.addEventListener("pointermove", handlePointerMove);
+
+
+        // STOP EFFECT WHEN POINTER LEAVES THE PAGE
+        document.addEventListener("pointerleave", function () {
+            pointer.active = false;
+        });
+
+        window.addEventListener("blur", function () {
+            pointer.active = false;
+        });
+
+
+        // TOUCH SUPPORT
+        window.addEventListener("pointerdown", function (event) {
+
+            if (event.pointerType === "touch") {
+
+                pointer.x = event.clientX;
+                pointer.y = event.clientY;
+
+                pointer.active = true;
+                pointer.lastMove = performance.now();
+
+                for (let i = 0; i < 12; i++) {
+                    createParticle(pointer.x, pointer.y, 10);
+                }
+            }
+
+        });
+
+
+        // GLOW ELEMENTS NEAR CURSOR
+        const glowElements = document.querySelectorAll(
+            "h1, h2, h3, p, a, button, .hobby-card, .smallcards"
+        );
+
+        glowElements.forEach(element => {
+            element.classList.add("liquid-glow");
+        });
+
+
+        function updateElementGlow() {
+
+            if (!pointer.active) {
+                glowElements.forEach(element => {
+                    element.classList.remove("liquid-active");
+                });
+
+                return;
+            }
+
+            glowElements.forEach(element => {
+
+                const rect = element.getBoundingClientRect();
+
+                const centerX = rect.left + rect.width / 2;
+                const centerY = rect.top + rect.height / 2;
+
+                const dx = centerX - pointer.x;
+                const dy = centerY - pointer.y;
+
+                const distance = Math.sqrt(dx * dx + dy * dy);
+
+                if (distance < 150) {
+                    element.classList.add("liquid-active");
+                } else {
+                    element.classList.remove("liquid-active");
+                }
+
+            });
+
+        }
+
+
+        // DRAW GLASS-LIKE LIQUID PARTICLES
+        function drawParticle(particle) {
+
+            ctx.save();
+
+            ctx.translate(particle.x, particle.y);
+
+            ctx.rotate(particle.rotation);
+
+            const alpha = particle.life;
+
+            // OUTER GLOW
+            ctx.shadowBlur = 25;
+            ctx.shadowColor = `hsla(${particle.hue}, 100%, 65%, ${alpha})`;
+
+            // LIQUID BODY
+            const gradient = ctx.createRadialGradient(
+                -particle.radius * 0.35,
+                -particle.radius * 0.4,
+                1,
+
+                0,
+                0,
+                particle.radius * particle.stretch
+            );
+
+            gradient.addColorStop(
+                0,
+                `rgba(255, 220, 255, ${alpha * 0.9})`
+            );
+
+            gradient.addColorStop(
+                0.2,
+                `hsla(${particle.hue}, 100%, 85%, ${alpha * 0.75})`
+            );
+
+            gradient.addColorStop(
+                0.55,
+                `hsla(${particle.hue}, 95%, 60%, ${alpha * 0.45})`
+            );
+
+            gradient.addColorStop(
+                1,
+                `hsla(${particle.hue}, 100%, 45%, 0)`
+            );
+
+            ctx.fillStyle = gradient;
+
+            ctx.beginPath();
+
+            ctx.ellipse(
+                0,
+                0,
+                particle.radius,
+                particle.radius * particle.stretch,
+                0,
+                0,
+                Math.PI * 2
+            );
+
+            ctx.fill();
+
+
+            // GLASS REFLECTION
+            ctx.shadowBlur = 0;
+
+            ctx.fillStyle = `rgba(255,255,255,${alpha * 0.65})`;
+
+            ctx.beginPath();
+
+            ctx.ellipse(
+                -particle.radius * 0.25,
+                -particle.radius * 0.35,
+                particle.radius * 0.2,
+                particle.radius * 0.1,
+                -0.5,
+                0,
+                Math.PI * 2
+            );
+
+            ctx.fill();
+
+
+            // SUBTLE PINK HIGHLIGHT
+            ctx.strokeStyle = `rgba(255, 100, 255, ${alpha * 0.35})`;
+            ctx.lineWidth = 1;
+
+            ctx.beginPath();
+
+            ctx.arc(
+                0,
+                0,
+                particle.radius * 0.75,
+                0.2,
+                Math.PI * 1.3
+            );
+
+            ctx.stroke();
+
+            ctx.restore();
+        }
+
+
+        // BACKGROUND ATMOSPHERE
+        function drawAtmosphere() {
+
+            const gradient = ctx.createRadialGradient(
+                pointer.x,
+                pointer.y,
+                0,
+                pointer.x,
+                pointer.y,
+                240
+            );
+
+            gradient.addColorStop(
+                0,
+                "rgba(150, 40, 255, 0.055)"
+            );
+
+            gradient.addColorStop(
+                0.5,
+                "rgba(100, 20, 200, 0.025)"
+            );
+
+            gradient.addColorStop(
+                1,
+                "rgba(80, 0, 150, 0)"
+            );
+
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, width, height);
+        }
+
+
+        // ANIMATION LOOP
+        function animate() {
+
+            ctx.clearRect(0, 0, width, height);
+
+            drawAtmosphere();
+
+            const now = performance.now();
+
+            // Stop creating new trails when the pointer is still
+            if (
+                pointer.active &&
+                now - pointer.lastMove > 100
+            ) {
+                pointer.active = false;
+            }
+
+            // Keep particles floating and dissolving
+            for (let i = particles.length - 1; i >= 0; i--) {
+
+                const particle = particles[i];
+
+                particle.x += particle.vx;
+                particle.y += particle.vy;
+
+                particle.vx *= 0.985;
+                particle.vy *= 0.985;
+
+                particle.life -= particle.decay;
+
+                particle.rotation += particle.rotationSpeed;
+
+                particle.radius *= 0.998;
+
+                if (particle.life <= 0 || particle.radius < 0.5) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                drawParticle(particle);
+            }
+
+            updateElementGlow();
+
+            requestAnimationFrame(animate);
+        }
+
+
+        // START ANIMATION
+        if (!reduceMotion) {
+            animate();
+        }
+
+    </script>
+
+</body>
+</html>
